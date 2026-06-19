@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+firebase-service-account.json
+serviceAccountKey.json
+google-services.json
+node_modules/
+.DS_Store
+*.log
+admin.html.template.bak

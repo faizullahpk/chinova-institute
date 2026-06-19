@@ -1,0 +1,17 @@
+# ---- Chinova Institute · Cloudflare Pages redirects ----
+# Handy short links you can share (e.g. chinovainstitute.pages.dev/whatsapp)
+/whatsapp    https://wa.me/923140688242                                  302
+/wa          https://wa.me/923140688242                                  302
+/enroll      https://wa.me/923140688242?text=I'd%20like%20to%20enroll    302
+/instagram   https://www.instagram.com/chinovainstitute                  302
+/ig          https://www.instagram.com/chinovainstitute                  302
+/facebook    https://web.facebook.com/profile.php?id=61590469271160      302
+/fb          https://web.facebook.com/profile.php?id=61590469271160      302
+/founder     /founder.html                                               302
+/ceo         /founder.html                                               302
+# Friendly section links
+/contact     /#contact                                                   302
+/courses     /#courses                                                   302
+/services    /#services                                                  302
+# Catch-all: any unknown path shows the homepage (real files are served first)
+/*           /index.html                                                 200
